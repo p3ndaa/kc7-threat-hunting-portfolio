@@ -320,14 +320,14 @@ InboundNetworkEvents
 
 > *Note: Techniques marked `(verify ID)` should be confirmed against MITRE ATT&CK v20.1 at `attack.mitre.org` prior to finalizing.*
 
-| Tactic | Technique Name | Technique ID | Observed Evidence in Case |
-|---|---|---|---|
-| Reconnaissance | Gather Victim Identity Information: Email Addresses | `T1589` / `T1589.002` | Collected Dwake's contact info/identity details from OWL Records site *(Pivot 1)*. |
-| Reconnaissance | Search Victim-Owned Websites | `T1594` | `18[.]66[.]52[.]227` enumerated 7 public `owl-records[.]com` pages *(Pivot 1)*. |
-| Initial Access | Spearphishing Link *(verify ID)* | `T1566.002` *(verify ID)* | 13 emails with `betterlyrics4u[.]com` links sent to 10 rappers/employees *(Pivot 3)*. |
-| Credential Access | Password-Reset / Recovery Abuse *(scratchpad listed `T1110` Brute Force — review fit)* | *(verify exact ID)* | Actor entered *known* public answers (`Washington`, `Fluffy`) from lyrics rather than brute-forcing *(Pivot 1)*. |
-| Persistence / Defense Evasion / Initial Access | Valid Accounts | `T1078` | Successful login to `MAIL-SERVER01` as `dwaudrey` from `18[.]66[.]52[.]227` *(Pivot 5)*. |
-| Collection | Email Collection: Remote Email Collection *(verify ID)* | `T1114.002` *(verify ID)* | Webmail keyword searches (`scandal`, `confidential`, `leak`, `secret`) and `Drafts` archive request *(Pivot 6)*. |
+| Tactic                                         | Technique Name                                      | Technique ID          | Observed Evidence in Case                                                                                        |
+| ---------------------------------------------- | --------------------------------------------------- | --------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Reconnaissance                                 | Gather Victim Identity Information: Email Addresses | `T1589` / `T1589.002` | Collected Dwake's contact info/identity details from OWL Records site *(Pivot 1)*.                               |
+| Reconnaissance                                 | Search Victim-Owned Websites                        | `T1594`               | `18[.]66[.]52[.]227` enumerated 7 public `owl-records[.]com` pages *(Pivot 1)*.                                  |
+| Initial Access                                 | Spearphishing Link                                  | `T1566.002`           | 13 emails with `betterlyrics4u[.]com` links sent to 10 rappers/employees *(Pivot 3)*.                            |
+| Credential Access                              | Password-Reset / Recovery Abuse                     | *T1110*               | Actor entered *known* public answers (`Washington`, `Fluffy`) from lyrics rather than brute-forcing *(Pivot 1)*. |
+| Persistence / Defense Evasion / Initial Access | Valid Accounts                                      | `T1078`               | Successful login to `MAIL-SERVER01` as `dwaudrey` from `18[.]66[.]52[.]227` *(Pivot 5)*.                         |
+| Collection                                     | Email Collection: Remote Email Collection           | `T1114.002`           | Webmail keyword searches (`scandal`, `confidential`, `leak`, `secret`) and `Drafts` archive request *(Pivot 6)*. |
 
 <br>
 
