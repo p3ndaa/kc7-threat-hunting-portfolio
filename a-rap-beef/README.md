@@ -318,7 +318,7 @@ InboundNetworkEvents
 
 ## 6. MITRE ATT&CK Mapping
 
-> *Note: Techniques marked `(verify ID)` should be confirmed against MITRE ATT&CK v20.1 at `attack.mitre.org` prior to finalizing.*
+
 
 | Tactic                                         | Technique Name                                      | Technique ID          | Observed Evidence in Case                                                                                        |
 | ---------------------------------------------- | --------------------------------------------------- | --------------------- | ---------------------------------------------------------------------------------------------------------------- |
