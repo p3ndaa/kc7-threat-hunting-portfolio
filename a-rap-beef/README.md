@@ -90,13 +90,13 @@ InboundNetworkEvents
 ```
 - **Finding:** The actor enumerated seven public URLs (`/artists/Dwake/`, `/artists/email_contacts/`, `/artists/booking_info/`, `/events/OWLRecords_concerts_2024/`, `/marketing/artist_profiles/`, `/marketing/press_releases/`, and `/legal/contact_us/`), initiated password resets targeting `username=dwaubrey` and `email=dwake_audrey[@]owl-records[.]com`, and submitted `answer_1=Washington` (mother's maiden name) and `answer_2=Fluffy` (first pet's name). Per scenario narrative, this enabled initial email takeover and subsequent reset/defacement of Dwake's Instagram account (`sprite_papi`).
 - **Evidence Screenshots:**
-  ![InboundNetworkEvents showing OWL Records public website reconnaissance](assets/01-recon-owl-records-urls.png)
+  - ![InboundNetworkEvents showing OWL Records public website reconnaissance](assets/01-recon-owl-records-urls.png)
   
-  ![InboundNetworkEvents showing password-reset requests for dwaubrey](assets/02-password-reset-requests.png)
+  - ![InboundNetworkEvents showing password-reset requests for dwaubrey](assets/02-password-reset-requests.png)
   
-  ![InboundNetworkEvents showing security-question answers Washington and Fluffy](assets/03-security-question-answers.png)
+  - ![InboundNetworkEvents showing security-question answers Washington and Fluffy](assets/03-security-question-answers.png)
   
-  ![Defaced Instagram post on sprite_papi (dwake) account](assets/04-dwake-instagram-defacement.png)
+  - ![Defaced Instagram post on sprite_papi (dwake) account](assets/04-dwake-instagram-defacement.png)
 
 ---
 
